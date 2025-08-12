@@ -1,0 +1,26 @@
+/* styles.css */
+body { -webkit-tap-highlight-color: transparent; }
+
+.card .card-header { font-weight: 600; }
+
+.badge-program {
+  font-size: .75rem;
+  padding: .4rem .6rem;
+  border-radius: 1rem;
+}
+
+.program-KLP1 { background: #e7f1ff; color: #0d6efd; }
+.program-Magang\ D1\ AKPY { background: #fff3cd; color: #856404; }
+.program-Magang\ S1\ INSTIPER { background: #e2f7e1; color: #0f5132; }
+
+.pointer { cursor: pointer; }
+
+/* Navbar auto-hide after click */
+.navbar-nav .nav-link { user-select: none; }
+
+/* table */
+table.table tbody tr td { vertical-align: middle; }
+
+.badge-status { font-weight: 600; }
+
+.app-section { /* hook untuk JS */ }
